@@ -42,3 +42,5 @@ this program on someone's personal computer, so I got to run the program on an a
 If I had the time I would like to add more calculators
 
 # acknowledgements
+I was inspired by my TA Lauren's picture changer.
+And I would like to acknowledge the land I am on and get to work and study on as it has been stolen from the native inhabitants of this area.
