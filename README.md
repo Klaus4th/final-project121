@@ -11,7 +11,8 @@ demo link here
 
 ## Features
 - Feature 1
-- screenshot!
+- <img width="1053" height="740" alt="image" src="https://github.com/user-attachments/assets/8d9417dd-9c2f-4bea-96c8-e8ac94e5842b" />
+
 explanation
 
 - Feature 2
