@@ -28,12 +28,17 @@ How to run:
 -Run python main.py
 
 #Learnings
-test cases
+It was a bit difficult to learn tkinter and to use a gui it was very new to me. I have been coding for a few years and have done quite a few websites
+but it was different to make this project even though it largely functions as a website. So I learned some cool new things.
+Previously I have worked with flask, sql and jinja in java and python to make websites, but making them here in tkinter was a bit different.
+Some things were easier a decent few were harder. I strugged to get user input to update the calculations and links were a bit tricky too.
+But it was a fun project and very practical, if not too creative.
 
 #Win
-suprises
-enjoyments
+I got to learn about a gui, because most of my coding experience previously has been on a virtual machine in a github codespace, I worked on
+this program on someone's personal computer, so I got to run the program on an actual computer so that was very cool and inspiringg!
 
 #future improvements
+If I had the time I would like to add more calculators
 
 # acknowledgements
