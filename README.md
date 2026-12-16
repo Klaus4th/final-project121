@@ -22,8 +22,10 @@ User can input a temperature in Fahrenheit and they will receive the temperature
 
 
 How to run:
--Step 1
--Step 2
+-Install python 3.
+-Download this repository
+-Open a terminal within the project folder.
+-Run python main.py
 
 #Learnings
 test cases
