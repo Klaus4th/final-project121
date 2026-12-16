@@ -10,14 +10,15 @@ demo link here
 
 
 ## Features
-- Feature 1
+- Celsius to Fahrenheit
 - <img width="1053" height="740" alt="image" src="https://github.com/user-attachments/assets/8d9417dd-9c2f-4bea-96c8-e8ac94e5842b" />
 
-explanation
+User can input a temperature in Celsius and they will receive the temperature in Fahrenheit
 
-- Feature 2
-- Screenshot!
-explanation
+- Fahrenheit to Celsius
+- <img width="1025" height="705" alt="image" src="https://github.com/user-attachments/assets/4153531c-eea9-43a3-b015-2b2eb805df48" />
+
+User can input a temperature in Fahrenheit and they will receive the temperature in Celsius
 
 
 How to run:
